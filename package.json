@@ -1,6 +1,5 @@
 {
   "dependencies": {
-    "@tailwindcss/cli": "^4.3.5",
-    "tailwindcss": "^4.3.5"
+    "bootstrap": "^5.3.9"
   }
 }
